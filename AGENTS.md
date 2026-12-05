@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy (profile, skills, projects, contact links) lives in `src/content/portfolio.ts`; section components in `src/components/portfolio/` only render it. Why: text changes stay in one file.
+- The resume is a static file at `public/downloads/resume.pdf`, linked with a same-origin `<a download>`. Why: no backend needed; replacing the file updates every download button.
+- The site is dark-only: `:root` in `src/styles.css` holds the dark palette, and components use semantic tokens only. Why: one visual direction, no theme switch.
+- Animations use `motion/react` under `<MotionConfig reducedMotion="user">`; CSS keyframe animations are disabled under `prefers-reduced-motion`. Why: respect visitors' motion settings.
