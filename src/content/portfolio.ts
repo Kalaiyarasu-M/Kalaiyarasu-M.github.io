@@ -27,16 +27,43 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    "I'm a developer who enjoys the whole journey of building for the web, from the first sketch to the final polish. I care about small details: smooth interactions, readable layouts and pages that load quickly.",
-    "When I'm not coding, I'm usually learning a new tool, improving an old project or exploring how good products are designed.",
+    "Motivated and detail-oriented B.Tech Computer Science and Business Systems (CSBS) student with a strong interest in web development, software engineering, and problem-solving. Skilled in programming fundamentals, database management, and responsive web design, with hands-on experience in academic and personal projects. Eager to apply technical knowledge, explore emerging technologies, and contribute effectively to internships and collaborative environments.",
   ],
   facts: [
-    { label: "Education", value: "B.E. Computer Science and Engineering" },
+    { label: "Name", value: "Kalaiyarasu M" },
+    { label: "Professional title", value: "Web Development Enthusiast" },
     { label: "Location", value: "India" },
-    { label: "Focus", value: "Web development" },
     { label: "Open to", value: "Internships and fresher roles" },
   ],
 };
+
+export type EducationItem = {
+  institution: string;
+  qualification: string;
+  year: string;
+  result: string;
+};
+
+export const education: EducationItem[] = [
+  {
+    institution: "Easwari Engineering College",
+    qualification: "B.Tech CSBS",
+    year: "2024–2028 (ongoing)",
+    result: "CGPA 7.86/10",
+  },
+  {
+    institution: "P.A.K. Palanisamy Hr. Sec. School",
+    qualification: "Class XII",
+    year: "2023–2024",
+    result: "85.3%",
+  },
+  {
+    institution: "Model Matriculation Hr. Sec. School",
+    qualification: "Class X",
+    year: "2021–2022",
+    result: "84.6%",
+  },
+];
 
 export type TechnicalSkill = { name: string; level: number };
 
