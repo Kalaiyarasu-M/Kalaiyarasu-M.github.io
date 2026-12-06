@@ -49,7 +49,7 @@ export const education: EducationItem[] = [
     institution: "Easwari Engineering College",
     qualification: "B.Tech CSBS",
     year: "2024–2028 (ongoing)",
-    result: "CGPA 7.86/10",
+    result: "CGPA 7.8/10 (up to 4th semester)",
   },
   {
     institution: "P.A.K. Palanisamy Hr. Sec. School",
