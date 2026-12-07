@@ -20,8 +20,18 @@ const links = [
     href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(profile.location)}`,
     icon: MapPin,
   },
-  { label: "LinkedIn", value: "Connect with me", href: profile.linkedin, icon: Linkedin },
-  { label: "GitHub", value: "See my code", href: profile.github, icon: Github },
+  {
+    label: "LinkedIn",
+    value: profile.linkedin.replace(/^https?:\/\/(www\.)?/, ""),
+    href: profile.linkedin,
+    icon: Linkedin,
+  },
+  {
+    label: "GitHub",
+    value: profile.github.replace(/^https?:\/\/(www\.)?/, ""),
+    href: profile.github,
+    icon: Github,
+  },
 ];
 
 export function Contact() {
