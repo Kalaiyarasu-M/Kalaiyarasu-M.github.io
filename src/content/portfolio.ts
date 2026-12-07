@@ -19,8 +19,8 @@ export const profile = {
   location: "Chennai, India",
   email: "m.kalaiyarasu007@gmail.com",
   phone: "+91 76049 93366",
-  linkedin: "https://www.linkedin.com/in/your-profile",
-  github: "https://github.com/your-username",
+  linkedin: "https://www.linkedin.com/in/m-kalaiyarasu-090003375",
+  github: "https://github.com/Kalaiyarasu-M",
   resumeFile: "/downloads/resume.pdf",
   resumeFileName: "M-Kalaiyarasu-Resume.pdf",
 };
@@ -49,7 +49,7 @@ export const education: EducationItem[] = [
     institution: "Easwari Engineering College",
     qualification: "B.Tech CSBS",
     year: "2024–2028 (ongoing)",
-    result: "CGPA 7.8/10 (up to 4th semester)",
+    result: "CGPA 7.9/10 (up to 4th semester)",
   },
   {
     institution: "P.A.K. Palanisamy Hr. Sec. School",
@@ -101,28 +101,28 @@ export const projects: Project[] = [
     description:
       "A weather app that shows live conditions and a five-day forecast for any city, with a clean card layout.",
     tools: ["HTML", "CSS", "JavaScript", "REST API"],
-    code: "https://github.com/your-username",
+    code: "https://github.com/Kalaiyarasu-M",
   },
   {
     title: "Task Flow",
     description:
       "A to-do manager with drag-and-drop boards, due dates and progress tracking to keep the day organised.",
     tools: ["React", "Tailwind CSS", "Local storage"],
-    code: "https://github.com/your-username",
+    code: "https://github.com/Kalaiyarasu-M",
   },
   {
     title: "Shop Lite",
     description:
       "A small online store front with product search, filters and a working cart, built to feel quick on phones.",
     tools: ["React", "JavaScript", "CSS"],
-    code: "https://github.com/your-username",
+    code: "https://github.com/Kalaiyarasu-M",
   },
   {
     title: "Quiz Master",
     description:
       "A timed quiz game with score tracking, categories and animated feedback for right and wrong answers.",
     tools: ["HTML", "CSS", "JavaScript"],
-    code: "https://github.com/your-username",
+    code: "https://github.com/Kalaiyarasu-M",
   },
 ];
 
