@@ -16,9 +16,9 @@ export const profile = {
   role: "Student and Aspiring Developer",
   intro:
     "I'm a student and fresher who loves building fast, clean and interactive websites. I enjoy turning ideas into real projects and I'm ready to learn and grow in my first role.",
-  location: "India",
-  email: "your.email@example.com",
-  phone: "+91 00000 00000",
+  location: "Chennai, India",
+  email: "m.kalaiyarasu007@gmail.com",
+  phone: "+91 76049 93366",
   linkedin: "https://www.linkedin.com/in/your-profile",
   github: "https://github.com/your-username",
   resumeFile: "/downloads/resume.pdf",
@@ -32,7 +32,7 @@ export const about = {
   facts: [
     { label: "Name", value: "Kalaiyarasu M" },
     { label: "Professional title", value: "Web Development Enthusiast" },
-    { label: "Location", value: "India" },
+    { label: "Location", value: "Chennai, India" },
     { label: "Open to", value: "Internships and fresher roles" },
   ],
 };

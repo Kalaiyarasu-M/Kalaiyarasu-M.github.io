@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Phone, Send } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
 import type { FormEvent } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -13,6 +13,12 @@ const links = [
     value: profile.phone,
     href: `tel:${profile.phone.replace(/\s/g, "")}`,
     icon: Phone,
+  },
+  {
+    label: "Location",
+    value: profile.location,
+    href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(profile.location)}`,
+    icon: MapPin,
   },
   { label: "LinkedIn", value: "Connect with me", href: profile.linkedin, icon: Linkedin },
   { label: "GitHub", value: "See my code", href: profile.github, icon: Github },
