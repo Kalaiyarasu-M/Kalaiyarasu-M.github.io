@@ -1,9 +1,10 @@
 import {
+  BookOpen,
   Clock,
   Lightbulb,
   MessagesSquare,
   RefreshCw,
-  Sparkles,
+  SearchCheck,
   Users,
   type LucideIcon,
 } from "lucide-react";
@@ -79,12 +80,13 @@ export const technicalSkills: TechnicalSkill[] = [
 export type SoftSkill = { name: string; note: string; icon: LucideIcon };
 
 export const softSkills: SoftSkill[] = [
+  { name: "Problem-Solving", note: "Break it down, then build", icon: Lightbulb },
   { name: "Communication", note: "Clear updates, clear ideas", icon: MessagesSquare },
   { name: "Teamwork", note: "Good work happens together", icon: Users },
-  { name: "Problem solving", note: "Break it down, then build", icon: Lightbulb },
-  { name: "Time management", note: "Deadlines are promises", icon: Clock },
+  { name: "Time Management", note: "Deadlines are promises", icon: Clock },
   { name: "Adaptability", note: "New tools, no problem", icon: RefreshCw },
-  { name: "Creativity", note: "Fresh angles on old problems", icon: Sparkles },
+  { name: "Attention to Detail", note: "Small things done right", icon: SearchCheck },
+  { name: "Continuous Learning", note: "Always picking up something new", icon: BookOpen },
 ];
 
 export type Project = {
